@@ -1,0 +1,14 @@
+.DS_Store
+*.xtc
+*.trr
+*.dcd
+*.nc
+*.cpt
+*.tpr
+*.edr
+.env
+*.pem
+id_*
+__pycache__/
+*.pyc
+.venv/
